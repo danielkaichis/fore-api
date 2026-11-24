@@ -1,4 +1,4 @@
-import { gql } from "apollo-server-express";
+import { gql } from "graphql-tag";
 import { db } from "../utils/db.js";
 import { Club } from "../types/fore.js";
 

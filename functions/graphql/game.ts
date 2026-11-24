@@ -1,4 +1,4 @@
-import { gql } from "apollo-server-express";
+import { gql } from "graphql-tag";
 import { db } from "../utils/db.js";
 import { Game, TeeBox } from "../types/fore.js";
 import { calculateHandicapDifferential } from "../utils/handicapUtil.js";

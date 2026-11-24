@@ -7,7 +7,7 @@ import cors from "cors";
 import { CLIENT_ORIGIN_URL } from "./utils/secrets.js";
 import { ApolloServer } from "@apollo/server";
 import { ApolloServerPluginDrainHttpServer } from "@apollo/server/plugin/drainHttpServer";
-import { expressMiddleware } from "@apollo/server/express4";
+import { expressMiddleware } from "@as-integrations/express4";
 import schema from "./graphql/schema.js";
 import { GraphQLError } from "graphql";
 

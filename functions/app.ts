@@ -1,5 +1,5 @@
 import { authenticateUserMiddleware } from "./utils/auth.js";
-import functions from "firebase-functions";
+import { onRequest } from "firebase-functions/https";
 
 import express from "express";
 import http from "http";
@@ -47,4 +47,4 @@ app.use(
   })
 );
 
-export const graphql = functions.https.onRequest(app);
+export const graphql = onRequest(app);

@@ -1,3 +1,4 @@
-import admin from "./admin.js";
+import "./admin.js";
+import { getFirestore } from "firebase-admin/firestore";
 
-export const db = admin.firestore();
+export const db = getFirestore();

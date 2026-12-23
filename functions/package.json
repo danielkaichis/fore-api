@@ -27,7 +27,8 @@
     "firebase-functions": "^7.4.0",
     "graphql": "^16.5.0",
     "graphql-tag": "^2.12.7",
-    "graphql-yoga": "^5.7.0"
+    "graphql-yoga": "^5.7.0",
+    "websocket-driver": "^0.8.3"
   },
   "devDependencies": {
     "@types/cors": "^2.8.12",
@@ -43,7 +44,9 @@
     "typescript": "^5.8.3"
   },
   "overrides": {
-    "jsonwebtoken": "^9.0.3"
+    "jsonwebtoken": "^9.0.3",
+    "semver": "^7.8.6",
+    "websocket-driver": "^0.8.3"
   },
   "private": true,
   "bundleDependencies": [
